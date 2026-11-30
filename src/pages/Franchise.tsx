@@ -59,7 +59,7 @@ export default function Franchise() {
                                 Aviation and technology education is one of India's fastest-growing industries. Amigo Academy offers entrepreneurs the opportunity to build a successful education business using a trusted, Maharashtra Government Certified brand.
                             </p>
                             <p>
-                                Founded in 2017, with over 10,000+ students trained, a 4.6★ reputation and three established Mumbai branches, we provide the support, systems and expertise to help our franchise partners succeed.
+                                Founded in 2018, with over 10,000+ students trained, a 4.6★ reputation and three established Mumbai branches, we provide the support, systems and expertise to help our franchise partners succeed.
                             </p>
                         </div>
 
@@ -117,8 +117,8 @@ export default function Franchise() {
                                 ),
                                 category: "TRACK RECORD",
                                 title: "Established Brand",
-                                desc: "A career academy built and proven in Mumbai since 2017.",
-                                points: ["Founded in 2017", "10,000+ students trained", "4.6★ rating • 790+ reviews"]
+                                desc: "A career academy built and proven in Mumbai since 2018.",
+                                points: ["Founded in 2018", "10,000+ students trained", "4.6★ rating • 790+ reviews"]
                             },
                             {
                                 icon: (
@@ -497,7 +497,7 @@ export default function Franchise() {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {[
                             {
-                                stat: "2017",
+                                stat: "2018",
                                 label: "Founded",
                                 sublabel: "PROVEN SINCE DAY ONE"
                             },

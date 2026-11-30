@@ -115,7 +115,7 @@ export default function GhatkoparBranch() {
               Amigo Academy<br />Ghatkopar Branch<br />(Head Office)
             </h1>
             <p className="text-slate-600 font-sans font-semibold text-xs sm:text-[16px] leading-relaxed max-w-xl">
-              Located in the heart of Ghatkopar, our Head Office has been helping students build successful careers in aviation and technology since 2017. Offering Maharashtra Government Certified aviation training, industry-focused programmes, dedicated placement support, and honest career guidance, the Ghatkopar branch welcomes students who are ready to take the first step towards their future.
+              Located in the heart of Ghatkopar, our Head Office has been helping students build successful careers in aviation and technology since 2018. Offering Maharashtra Government Certified aviation training, industry-focused programmes, dedicated placement support, and honest career guidance, the Ghatkopar branch welcomes students who are ready to take the first step towards their future.
             </p>
             <div className="pt-2">
               <button
@@ -149,7 +149,7 @@ export default function GhatkoparBranch() {
             </h1>
 
             <p className="text-[#475569] text-[12.5px] leading-relaxed mb-6 font-medium">
-              Located in the heart of Ghatkopar, our Head Office has been helping students build careers in aviation and technology since 2017, with Maharashtra Government Certified aviation training, practical programmes, placement support, and honest career guidance.
+              Located in the heart of Ghatkopar, our Head Office has been helping students build careers in aviation and technology since 2018, with Maharashtra Government Certified aviation training, practical programmes, placement support, and honest career guidance.
             </p>
 
             <div>
@@ -174,7 +174,7 @@ export default function GhatkoparBranch() {
             </h2>
             <div className="space-y-5 text-slate-600 font-sans font-semibold text-xs sm:text-[16px] leading-relaxed">
               <p>
-                The Ghatkopar branch is the Head Office of Amigo Academy and has been at the centre of our journey since the academy was established in 2017. Conveniently located opposite Ghatkopar Railway Station, this branch provides students with easy access to career-focused training, personalised guidance, and admission support.
+                The Ghatkopar branch is the Head Office of Amigo Academy and has been at the centre of our journey since the academy was established in 2018. Conveniently located opposite Ghatkopar Railway Station, this branch provides students with easy access to career-focused training, personalised guidance, and admission support.
               </p>
               <p>
                 Whether you're exploring your options after 12th or planning a career in aviation or technology, our team is here to help you make informed decisions with confidence.

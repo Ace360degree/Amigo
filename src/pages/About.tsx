@@ -140,7 +140,7 @@ export default function About({ setCurrentPage }: AboutProps = {}) {
             alt="Cabin Crew Cabin Flight"
             className="h-full w-full object-cover lg:object-left-bottom"
             onError={(e) => {
-              // Fallback mockup image
+              // Fallback up image
               e.currentTarget.src = "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&q=80&w=800";
             }}
           />
@@ -182,7 +182,7 @@ export default function About({ setCurrentPage }: AboutProps = {}) {
                 Amigo Academy is a leading career-focused professional training institute, committed to transforming ambition into achievement.
               </p>
               <p>
-                Founded in 2017, the academy was built with a single vision — to bridge the gap between education and employability through industry-aligned, placement-driven training programs.
+                Founded in 2018, the academy was built with a single vision — to bridge the gap between education and employability through industry-aligned, placement-driven training programs.
               </p>
             </div>
 
@@ -774,12 +774,6 @@ export default function About({ setCurrentPage }: AboutProps = {}) {
                 img: new URL("../assets/img/Director1.png", import.meta.url).href,
                 linkedin: "https://www.linkedin.com/in/irfaan-i-shaikh-4ba267164/"
               },
-              {
-                name: "Niraav joshi",
-                role: "Director",
-                img: new URL("../assets/img/Director2.png", import.meta.url).href,
-                linkedin: "https://linkedin.com"
-              }
             ].map((member, idx) => (
               <div key={idx} className="flex flex-col items-center">
                 {/* Circular Avatar */}

@@ -45,8 +45,8 @@ const overview: OverviewItem[] = [
   { label: "Timing", value: "Morning / Afternoon / Evening" },
   { label: "Our Branches", value: "Ghatkopar, Andheri & Thane" },
   { label: "Age", value: "17 to 25 Years" },
-  { label: "Duration", value: "12 Months (5 Days/Week, 2 Hours/Day)" },
-  { label: "Eligibility", value: "12th Pass" },
+  { label: "Duration", value: "6 Months (5 Days/Week, 2 Hours/Day)" },
+  { label: "Eligibility", value: "12th Pass (HSC / 10+2)"},
 ];
 
 const highlights: HighlightCard[] = [
@@ -87,7 +87,7 @@ const eligibilityCards: EligibilityCard[] = [
   {
     title: "Educational Qualification",
     tag: "Required",
-    detail: "12th Pass (any stream)",
+    detail: "12th Pass (HSC / 10+2)",
     note: "Science, IT, and Commerce backgrounds welcome - open to beginners interested in data and AI",
   },
   {
@@ -125,12 +125,11 @@ const eligibilityCards: EligibilityCard[] = [
 const faqItems: FaqItem[] = [
   {
     question: "What is the duration of the AI & Data Science course?",
-    answer: "The AI & Data Science course is a 12-month program with 5 days a week and 2 hours a day. Morning, afternoon, and evening batches are available at our Ghatkopar, Andheri & Thane branches.",
+    answer: "The AI & Data Science course is a 6-month program with 5 days a week and 2 hours a day. Morning, afternoon, and evening batches are available at our Ghatkopar, Andheri & Thane branches.",
   },
   {
     question: "What is the eligibility for the AI & Data Science course?",
-    answer: "The basic eligibility is 12th pass from any stream. We also welcome students from IT, commerce, and science backgrounds who want to start a career in data and AI.",
-  },
+  answer: "The basic eligibility is 12th Pass (HSC / 10+2) from any stream. We also welcome students from IT, commerce, and science backgrounds who want to start a career in data and AI.",},
   {
     question: "What will I learn in the AI & Data Science course?",
     answer: "You will learn Python, data analysis, machine learning, deep learning, generative AI, statistics, project building, and job-readiness skills.",
@@ -153,8 +152,7 @@ const faqItems: FaqItem[] = [
   },
   {
     question: "Can I do the AI & Data Science course after 12th?",
-    answer: "Yes, 12th pass students can apply. It is one of the most common entry points into the field.",
-  },
+answer: "Yes, students who have completed 12th (HSC / 10+2) can apply for the AI & Data Science course.",  },
   {
     question: "Does Amigo Academy provide placement support for data science students?",
     answer: "Yes, we provide placement support, interview preparation, and career counselling to help students prepare for suitable opportunities.",
@@ -274,7 +272,7 @@ export default function AiDataScienceGenerative() {
     <div className="mt-4 space-y-[5px]">
 
       <p className="text-[12px] font-semibold text-[#1f3658]">
-        • 12 Months
+        • 6 Months
       </p>
 
       <p className="text-[12px] font-semibold text-[#1f3658]">
@@ -387,7 +385,7 @@ export default function AiDataScienceGenerative() {
                   AI &amp; Data Science with Generative AI &amp; Machine Learning
                 </h1>
                 <div className="text-sm sm:text-base font-semibold text-slate-700 leading-6">
-                  12 Months <span className="mx-2 text-slate-300">&bull;</span> Certificate Program <span className="mx-2 text-[#e31e24]">&bull;</span> Live Projects
+                  6 Months <span className="mx-2 text-slate-300">&bull;</span> Certificate Program <span className="mx-2 text-[#e31e24]">&bull;</span> Live Projects
                 </div>
               </div>
 
@@ -450,7 +448,7 @@ export default function AiDataScienceGenerative() {
           <div className="rounded-[22px] bg-[#294f9f] px-4 sm:px-7 md:px-8 py-6 sm:py-8 shadow-[0_12px_28px_rgba(15,42,74,0.16)]">
             <div className="max-w-4xl">
               <h2 className="text-[22px] sm:text-[30px] font-extrabold text-white leading-tight text-center sm:text-left">
-                Kickstart Your Career In 12 Months
+                Kickstart Your Career In 6 Months
               </h2>
               <p className="mt-1 text-[10px] sm:text-xs font-medium text-white/85 text-center sm:text-left">
                 Get Batch timings and Seat availability
@@ -530,7 +528,7 @@ export default function AiDataScienceGenerative() {
               Do You Meet the Eligibility Criteria?
             </h2>
             <p className="mx-auto mt-3 max-w-3xl text-xs sm:text-sm leading-7 text-slate-500">
-              Check if you qualify for our 12-month AI &amp; Data Science with Generative AI &amp; Machine Learning.
+              Check if you qualify for our 6-month AI &amp; Data Science with Generative AI &amp; Machine Learning.
             </p>
           </div>
 
@@ -608,39 +606,42 @@ export default function AiDataScienceGenerative() {
           </p>
 
           <div className="mt-10 space-y-3 text-left">
-            {faqItems.map((faq, index) => {
-              const isOpen = index === 0;
-              return (
-                <details
-                  key={faq.question}
-                  open={isOpen}
-                  className="group rounded-xl border border-[#e8eef8] bg-white shadow-[0_10px_28px_rgba(15,42,74,0.05)] overflow-hidden"
-                >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-semibold text-[#1e2a44]">
-                    <span className="flex items-center gap-3">
-                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#2a67b1] text-[10px] font-bold text-white">
-                        {index + 1}
-                      </span>
-                      <span>{faq.question}</span>
-                    </span>
-                    <svg
-                      className="h-4 w-4 shrink-0 text-slate-400 transition-transform duration-300 group-open:rotate-180"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth={2.25}
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </summary>
-                  <div className="border-t border-[#edf1f7] px-4 py-4">
-                    <div className="rounded-lg border-l-4 border-[#2a67b1] bg-[#f8fbff] px-4 py-4 text-xs sm:text-sm leading-6 text-slate-500">
-                      {faq.answer}
-                    </div>
-                  </div>
-                </details>
-              );
-            })}
+            {faqItems.map((faq, index) => (
+  <details
+    key={faq.question}
+    className="group rounded-xl border border-[#e8eef8] bg-white shadow-[0_10px_28px_rgba(15,42,74,0.05)] overflow-hidden"
+  >
+    <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-sm font-semibold text-[#1e2a44]">
+      <span className="flex items-center gap-3">
+        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#2a67b1] text-[10px] font-bold text-white">
+          {index + 1}
+        </span>
+
+        <span>{faq.question}</span>
+      </span>
+
+      <svg
+        className="h-4 w-4 shrink-0 text-slate-400 transition-transform duration-300 group-open:rotate-180"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={2.25}
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M19 9l-7 7-7-7"
+        />
+      </svg>
+    </summary>
+
+    <div className="border-t border-[#edf1f7] px-4 py-4">
+      <div className="rounded-lg border-l-4 border-[#2a67b1] bg-[#f8fbff] px-4 py-4 text-xs sm:text-sm leading-6 text-slate-500">
+        {faq.answer}
+      </div>
+    </div>
+  </details>
+))}
           </div>
 
           <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">

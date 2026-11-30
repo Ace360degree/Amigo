@@ -81,7 +81,7 @@ const comparisonRows: ComparisonRow[] = [
   {
     label: "Duration",
     cabinCrew: "12 Months",
-    groundStaff: "12 Months",
+    groundStaff: "6 Months",
     aiDataScience: "12 Months",
   },
   {
@@ -97,11 +97,11 @@ const comparisonRows: ComparisonRow[] = [
     aiDataScience: "Typically 18+",
   },
   {
-    label: "Certification",
-    cabinCrew: "Maharashtra Govt. Certified",
-    groundStaff: "Maharashtra Govt. Certified",
-    aiDataScience: "Industry-Oriented Professional Training",
-  },
+  label: "Certification",
+  cabinCrew: "MSBSVET Certified",
+  groundStaff: "MSBSVET Certified",
+  aiDataScience: "Industry-Oriented Professional Training",
+},
   {
     label: "Career Type",
     cabinCrew: "In-flight service",
@@ -162,9 +162,9 @@ const whyCards: WhyCard[] = [
     eyebrow: "Track Record",
     title: "Established Brand",
     description:
-      "A trusted academy built and proven in Mumbai since 2017.",
+      "A trusted academy built and proven in Mumbai since 2018.",
     bullets: [
-      "Founded in 2017",
+      "Founded in 2018",
       "10,000+ students trained",
       "4.6+ rating from reviews",
     ],
@@ -256,11 +256,11 @@ const faqItems: FaqItem[] = [
     answer:
       "We currently offer three main courses: Air Hostess / Cabin Crew, Airport Ground Staff, and AI & Data Science.",
   },
-  {
-    question: "Are all courses government certified?",
-    answer:
-      "Yes, the aviation programs are Maharashtra Government Certified and the AI & Data Science track is industry-oriented professional training.",
-  },
+ {
+  question: "Are all courses government certified?",
+  answer:
+    "The aviation courses are certified by MSBSVET (Maharashtra State Board of Skill, Vocational Education and Training). The AI & Data Science course is industry-oriented professional training.",
+},
   {
     question: "How long are the courses?",
     answer:
@@ -350,11 +350,10 @@ const courses: CourseCard[] = [
     image: coursesCard1,
     accent: "#e31e24",
     highlights: [
-      "Cabin crew training",
-      "Aviation grooming and etiquette",
-      "Communication and interview prep",
-      "Passenger handling basics",
-    ],
+  "In-flight safety & first aid",
+  "Grooming & personality",
+  "MSBSVET certified",
+],
     outcomes: ["Cabin Crew", "Air Hostess", "Flight Attendant", "Customer Service"],
     cta: "Explore Air Hostess / Cabin Crew Course",
   },
@@ -366,11 +365,10 @@ const courses: CourseCard[] = [
     image: coursesCard2,
     accent: "#1e417a",
     highlights: [
-      "Airport operations fundamentals",
-      "Passenger service training",
-      "Security and ramp awareness",
-      "Hospitality and workflow management",
-    ],
+  "Passenger handling & ticketing",
+  "Airport operations",
+  "MSBSVET certified",
+],
     outcomes: ["Airport Ground Staff", "Passenger Service Executive", "Check-in Executive", "Customer Service"],
     cta: "Explore Airport Ground Staff Course",
   },
@@ -381,12 +379,11 @@ const courses: CourseCard[] = [
       "Technology is shaping the future of every industry. This track helps students learn Python, machine learning, analytics, and practical data skills for modern entry-level tech roles.",
     image: coursesCard3,
     accent: "#0b2f61",
-    highlights: [
-      "Core Python and analytics",
-      "Machine learning introduction",
-      "Data handling and visualization",
-      "Project-based practical learning",
-    ],
+   highlights: [
+  "Python & machine learning",
+  "Generative AI projects",
+  "Placement support",
+],
     outcomes: ["AI Associate", "Data Analyst", "Junior Data Scientist", "Machine Learning Assistant"],
     cta: "Explore AI & Data Science Course",
   },
