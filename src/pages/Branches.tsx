@@ -160,9 +160,9 @@ export default function Branches() {
 
         <div className="relative mx-auto max-w-7xl px-6 sm:px-8 md:px-12 py-6 lg:py-10">
           <div className="max-w-[540px] space-y-6">
-            <h1 className="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#112a46] leading-[1.1]">
+            <p className="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#112a46] leading-[1.1]">
               Find an Amigo Academy Branch Near You
-            </h1>
+            </p>
             <p className="text-sm sm:text-[15px] leading-[1.7] text-slate-500 font-normal">
               With three branches across Mumbai, Amigo Academy makes quality career-focused
               education more accessible to students. Whether you choose our Ghatkopar,
@@ -196,11 +196,11 @@ export default function Branches() {
 
           {/* Text Content overlay matching screenshot */}
           <div className="absolute inset-y-0 left-0 z-10 px-5 flex flex-col justify-center max-w-[280px]">
-            <h1 className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
+          <p className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
               Find an Amigo<br />
               Academy Branch<br />
               Near You
-            </h1>
+            </p>
 
             <p className="text-[#475569] text-[12.5px] leading-relaxed mb-6 font-medium">
               With three branches across Mumbai— Ghatkopar, Andheri, and Thane— Amigo Academy makes career-focused education more accessible, with the same practical training, placement support, and career guidance at every location.

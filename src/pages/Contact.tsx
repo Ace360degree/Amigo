@@ -30,8 +30,8 @@ export default function Contact({ setCurrentPage }: ContactProps = {}) {
 
                 <div className="mt-4 sm:mt-7">
                   <a
-                    href="#enquiry-form"
-                    className="inline-flex items-center gap-2 rounded-full bg-[#e31e24] px-6 sm:px-8 py-3 text-[11px] sm:text-sm font-bold text-white shadow-[0_10px_22px_rgba(227,30,36,0.22)] transition-all duration-300 hover:bg-[#c2141a] active:scale-95"
+                    href="#enquiry-form"className="btn-primary"
+
                   >
                     Contact Now
                     <span aria-hidden="true">→</span>
@@ -605,21 +605,53 @@ function EnquiryForm() {
     message: ""
   });
   const [submitted, setSubmitted] = useState(false);
+  const [errors, setErrors] = useState({
+  mobile: "",
+  email: ""
+});
 
-  const handleFormSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({
-        name: "",
-        mobile: "",
-        email: "",
-        type: "Admission",
-        message: ""
-      });
-    }, 3000);
+  
+const handleFormSubmit = (e: React.FormEvent) => {
+  e.preventDefault();
+
+  const newErrors = {
+    mobile: "",
+    email: ""
   };
+
+  const cleanMobile = formData.mobile.replace(/\D/g, "");
+
+  if (!/^[6-9]\d{9}$/.test(cleanMobile)) {
+    newErrors.mobile = "Please enter a valid 10-digit mobile number.";
+  }
+
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  if (!emailRegex.test(formData.email.trim())) {
+    newErrors.email = "Please enter a valid email address.";
+  }
+
+  setErrors(newErrors);
+
+  if (newErrors.mobile || newErrors.email) {
+    return;
+  }
+
+  setSubmitted(true);
+
+  setTimeout(() => {
+    setSubmitted(false);
+    setFormData({
+      name: "",
+      mobile: "",
+      email: "",
+      type: "Admission",
+      message: ""
+    });
+    setErrors({ mobile: "", email: "" });
+  }, 3000);
+};
+
 
   if (submitted) {
     return (
@@ -650,15 +682,26 @@ function EnquiryForm() {
         {/* Mobile input */}
         <div className="flex flex-col space-y-1.5">
           <label className="text-[10px] font-extrabold text-[#0b2f61] uppercase tracking-wider font-sans">Mobile</label>
-          <input
-            type="tel"
-            required
-            pattern="[0-9]{10}"
-            value={formData.mobile}
-            onChange={(e) => setFormData({ ...formData, mobile: e.target.value })}
-            placeholder="10-digit mobile number"
-            className="border border-neutral-200 rounded-xl px-4 py-3 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0b2f61]/10 focus:border-[#0b2f61] placeholder-neutral-400 font-medium"
-          />
+         
+<input
+  type="tel"
+  required
+  maxLength={10}
+  inputMode="numeric"
+  value={formData.mobile}
+  onChange={(e) => {
+    const value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    setFormData({ ...formData, mobile: value });
+    setErrors({ ...errors, mobile: "" });
+  }}
+  placeholder="10-digit mobile number"
+  className={`border ${errors.mobile ? "border-red-500" : "border-neutral-200"} rounded-xl px-4 py-3 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0b2f61]/10 focus:border-[#0b2f61] placeholder-neutral-400 font-medium`}
+/>
+
+{errors.mobile && (
+  <p className="text-xs text-red-500">{errors.mobile}</p>
+)}
+
         </div>
       </div>
 
@@ -666,14 +709,29 @@ function EnquiryForm() {
         {/* Email input */}
         <div className="flex flex-col space-y-1.5">
           <label className="text-[10px] font-extrabold text-[#0b2f61] uppercase tracking-wider font-sans">Email</label>
-          <input
-            type="email"
-            required
-            value={formData.email}
-            onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            placeholder="you@example.com"
-            className="border border-neutral-200 rounded-xl px-4 py-3 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0b2f61]/10 focus:border-[#0b2f61] placeholder-neutral-400 font-medium"
-          />
+         
+
+<input
+  type="email"
+  required
+  value={formData.email}
+  onChange={(e) => {
+    setFormData({ ...formData, email: e.target.value });
+    setErrors({ ...errors, email: "" });
+  }}
+  placeholder="you@example.com"
+  className={`border ${errors.email ? "border-red-500" : "border-neutral-200"} rounded-xl px-4 py-3 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#0b2f61]/10 focus:border-[#0b2f61] placeholder-neutral-400 font-medium`}
+/>
+
+{errors.email && (
+  <p className="text-xs text-red-500">{errors.email}</p>
+)}
+
+
+{errors.mobile && (
+  <p className="text-xs text-red-500">{errors.mobile}</p>
+)}
+
         </div>
 
         {/* Enquiry type selector */}
@@ -711,7 +769,7 @@ function EnquiryForm() {
           type="submit"
           className="w-full bg-[#e31e24] hover:bg-[#c2141a] text-white font-sans font-bold text-xs sm:text-sm py-4 rounded-full shadow-[0_12px_24px_rgba(227,30,36,0.18)] transition-all active:scale-95 uppercase tracking-wider flex items-center justify-center gap-2"
         >
-          <span>🚀</span> Send Enquiry
+          <span>🚀</span> Check Course Fees & Eligibility
         </button>
 
         <p className="text-[10px] text-neutral-400 flex items-center justify-center gap-1 font-semibold">

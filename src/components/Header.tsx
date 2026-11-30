@@ -33,18 +33,17 @@ export default function Header() {
         </p>
       </div>
 
-      <div className="w-full bg-[#0b2f61] text-[#ffd300] py-2 px-4 overflow-hidden relative border-b border-blue-950/20">
-        <div className="relative w-full flex items-center">
-          <div className="animate-marquee whitespace-nowrap flex items-center text-[10px] sm:text-sm font-bold tracking-wide gap-8">
-            <span>
-              🚀 Become an Air Hostess in Mumbai in Just 12 Months | 🎓 Up to ₹50,000 Scholarship Available | ✈️ 10,000+ Students Placed with Top Airlines | ⏳ Limited seats - apply now to secure your spot! &nbsp;&nbsp;|
-            </span>
-            <span>
-              🚀 Become an Air Hostess in Mumbai in Just 12 Months | 🎓 Up to ₹50,000 Scholarship Available | ✈️ 10,000+ Students Placed with Top Airlines | ⏳ Limited seats - apply now to secure your spot! &nbsp;&nbsp;|
-            </span>
-          </div>
-        </div>
-      </div>
+     
+<div className="w-full bg-[#0b2f61] text-[#ffd300] py-2 px-4 overflow-hidden relative border-b border-blue-950/20">
+  <div className="relative w-full flex items-center overflow-hidden">
+    <div className="animate-marquee whitespace-nowrap text-[10px] sm:text-sm font-bold tracking-wide">
+      <span>
+        🚀 Become an Air Hostess in Mumbai in Just 12 Months | 🎓 Up to ₹50,000 Scholarship Available | ✈️ 10,000+ Students Placed with Top Airlines | ⏳ Limited seats - apply now to secure your spot!
+      </span>
+    </div>
+  </div>
+</div>
+
 
       <div className="w-full border-b border-neutral-100 shadow-sm py-3 px-4 sm:px-6 md:px-8">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-3 lg:gap-6">
@@ -143,7 +142,7 @@ export default function Header() {
 
             <button
               onClick={() => handleNavClick("/contact")}
-              className="bg-[#e31e24] hover:bg-[#c2141a] text-white font-sans font-bold text-[10px] sm:text-sm px-3 sm:px-5 py-2 sm:py-3 rounded-full shadow-md hover:shadow-lg transition-all active:scale-95 whitespace-nowrap focus:outline-none"
+                            className="btn-primary w-full sm:w-auto"
             >
               Check my Eligibility
             </button>

@@ -42,9 +42,9 @@ export default function CareerGuides() {
 
         <div className="relative max-w-7xl mx-auto w-full px-6 sm:px-8 md:px-12 z-20 py-16 lg:py-0">
           <div className="max-w-xl lg:max-w-[680px] text-left flex flex-col space-y-6">
-            <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.15]">
+            <p className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.15]">
               Career Guides to Help You Make the Right Career Choice
-            </h1>
+            </p>
 
             <p className="text-slate-600 font-sans font-semibold text-xs sm:text-[18px] leading-relaxed max-w-lg sm:max-w-xl">
               Career Guides are designed to help you understand different professions before choosing a course. From eligibility and career growth to salary, industry insights, and career options after 12th, you'll find practical guidance that helps you make informed decisions with confidence.
@@ -75,13 +75,13 @@ export default function CareerGuides() {
 
           {/* Text Content overlay matching screenshot */}
           <div className="absolute inset-y-0 left-0 z-10 px-5 flex flex-col justify-center max-w-[310px]">
-            <h1 className="text-[32px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
+            <p className="text-[32px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
               Career Guides<br />
               to Help You<br />
               Make the<br />
               Right Career<br />
               Choice
-            </h1>
+            </p>
 
             <p className="text-[#475569] text-[13px] leading-relaxed mb-6 font-medium max-w-[200px]">
               Every successful career begins with the right training. At Amigo Academy, our industry-focused programmes in Cabin Crew, Airport Operations, and AI &amp; Data Science equip students with practical skills, confidence, and career-ready expertise.

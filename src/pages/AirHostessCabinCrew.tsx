@@ -307,11 +307,11 @@ export default function AirHostessCabinCrew() {
               </span>
             </div>
 
-            <h1 className="text-[40px] sm:text-[42px] lg:text-[45px] font-outfit font-extrabold text-[#17365d] leading-[1.08] tracking-tight">
+            <p className="text-[40px] sm:text-[42px] lg:text-[45px] font-outfit font-extrabold text-[#17365d] leading-[1.08] tracking-tight">
               Air Hostess / Cabin Crew &amp;
               <br />
               Hospitality Management
-            </h1>
+            </p>
 
             <div className="flex flex-wrap items-center gap-2 mt-3 text-[16px] font-semibold">
               <span className="text-[#17365d]">12 Months</span>
@@ -410,12 +410,12 @@ export default function AirHostessCabinCrew() {
 
           {/* Text Overlay Pinned to Left */}
           <div className="absolute inset-y-0 left-0 z-10 px-5 flex flex-col justify-center max-w-[275px]">
-            <h1 className="text-[26px] font-extrabold text-[#17365d] leading-[1.16] tracking-tight">
+            <p className="text-[26px] font-extrabold text-[#17365d] leading-[1.16] tracking-tight">
               Air Hostess /<br />
               Cabin Crew &amp;<br />
               Hospitality<br />
               Management
-            </h1>
+            </p>
 
             <ul className="mt-5 space-y-2.5 text-[13px] font-bold">
               <li className="flex items-center gap-2 text-[#17365d]">

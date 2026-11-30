@@ -140,7 +140,7 @@ export default function About({ setCurrentPage }: AboutProps = {}) {
             alt="Cabin Crew Cabin Flight"
             className="h-full w-full object-cover lg:object-left-bottom"
             onError={(e) => {
-              // Fallback up image
+              // Fallback mockup image
               e.currentTarget.src = "https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&q=80&w=800";
             }}
           />
@@ -774,6 +774,7 @@ export default function About({ setCurrentPage }: AboutProps = {}) {
                 img: new URL("../assets/img/Director1.png", import.meta.url).href,
                 linkedin: "https://www.linkedin.com/in/irfaan-i-shaikh-4ba267164/"
               },
+             
             ].map((member, idx) => (
               <div key={idx} className="flex flex-col items-center">
                 {/* Circular Avatar */}

@@ -40,6 +40,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
   // Form states
   const [mobileNumber, setMobileNumber] = useState("");
   const [fullName, setFullName] = useState("");
+  const [mobileError, setMobileError] = useState("");
   const [selectedCourse, setSelectedCourse] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("");
   const [selectedAge, setSelectedAge] = useState("");
@@ -49,14 +50,27 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
 
 
 
-  const handleApply = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!mobileNumber || !fullName || !selectedCourse || !selectedBranch || !selectedAge || !selectedGender) {
-      alert("Please fill in all required fields.");
-      return;
-    }
-    alert(`Success! Application submitted for ${fullName}. We will contact you shortly.`);
-  };
+ 
+const handleApply = (e: React.FormEvent) => {
+  e.preventDefault();
+
+  const cleanMobile = mobileNumber.replace(/\D/g, "");
+
+  if (!/^[6-9]\d{9}$/.test(cleanMobile)) {
+    setMobileError("Please enter a valid 10-digit mobile number.");
+    return;
+  }
+
+  setMobileError("");
+
+  if (!fullName || !selectedCourse || !selectedBranch || !selectedAge || !selectedGender) {
+    alert("Please fill in all required fields.");
+    return;
+  }
+
+  alert(`Success! Application submitted for ${fullName}. We will contact you shortly.`);
+};
+
 
   const coursesList = [
     "Air Hostess & Cabin Crew",
@@ -87,7 +101,9 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             alt="Amigo Academy Aviation Classroom"
             className="w-full h-full object-cover object-center"
           />
-        </div>
+        </div>{/* Dark Gradient Overlay for Hero Text Readability */}
+<div className="absolute inset-0 z-10 bg-gradient-to-r from-[#07182d]/95 via-[#0f2a4a]/85 to-[#0f2a4a]/55" />
+
 
         {/* Content Area */}
         <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 pt-10 sm:pt-12 pb-20 sm:pb-28 lg:py-24 relative z-20 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8">
@@ -95,22 +111,28 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           {/* Left Column: Heading and Text */}
           <div className="lg:col-span-6 flex flex-col space-y-4 sm:space-y-6 text-left items-start justify-center max-w-xl">
 
-            <h1 className="text-[2rem] leading-[1.05] sm:text-5xl lg:text-[54px] font-sans font-extrabold tracking-tight text-[#0f2a4a] sm:leading-[1.12] max-w-[12ch] sm:max-w-none">
-                Launch Your Career as an Air Hostess or Ground Staff with 100% Placement Assistance
+           <h1 className="text-[2rem] leading-[1.05] sm:text-5xl lg:text-[54px] font-sans font-extrabold tracking-tight text-white sm:leading-[1.12] max-w-[12ch] sm:max-w-none drop-shadow-lg">
 
-         </h1>
+  Launch Your Career as an Air Hostess or Ground Staff with{" "}
 
-            <p className="text-slate-600 text-xs sm:text-sm sm:text-base leading-relaxed font-sans max-w-md sm:max-w-xl">
+  <span className="text-[#F5C542]">
+    100% Placement Assistance
+  </span>
+
+</h1>
+           
+
+            <p className="text-slate-100 text-xs sm:text-base leading-relaxed font-sans max-w-md sm:max-w-xl drop-shadow-sm">
               <span className="block sm:inline">Air Hostess & Cabin Crew</span>
-              <span className="hidden sm:inline text-slate-400 font-bold mx-2">*</span>
+              <span className="hidden sm:inline text-slate-300 font-bold mx-2">*</span>
               <span className="block sm:inline">Airport Ground Staff & Hospitality</span>
-              <span className="hidden sm:inline text-slate-400 font-bold mx-2">*</span>
+              <span className="hidden sm:inline text-slate-300 font-bold mx-2">*</span>
               <span className="block sm:inline">Cruise Line & Hospitality Management</span>
-              <span className="hidden sm:inline text-slate-400 font-bold mx-2">*</span>
+              <span className="hidden sm:inline text-slate-300 font-bold mx-2">*</span>
               <span className="block sm:inline">Digital Marketing</span>
-              <span className="hidden sm:inline text-slate-400 font-bold mx-2">*</span>
+           <span className="hidden sm:inline text-slate-300 font-bold mx-2">*</span>
               <span className="block sm:inline">Cyber Security</span>
-              <span className="hidden sm:inline text-slate-400 font-bold mx-2">*</span>
+         <span className="hidden sm:inline text-slate-300 font-bold mx-2">*</span>
               <span className="block sm:inline">AI & Data Science</span>
             </p>
 
@@ -119,8 +141,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                 const element = document.getElementById("eligibilityForm");
                 element?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="w-full sm:w-auto justify-center bg-[#e31e24] hover:bg-[#c2141a] text-white font-sans font-bold text-xs sm:text-sm px-5 sm:px-6 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all active:scale-95 flex items-center gap-2 group focus:outline-none"
-            >
+            >className="btn-primary w-full sm:w-auto"
               Enroll Now To Avail Scholarship
               <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -141,20 +162,34 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
 
               {/* Mobile Number */}
-              <div className="relative flex items-center">
+              <div className="relative flex flex-col">
                 <span className="absolute left-4 text-slate-400">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
                 </span>
-                <input
-                  type="tel"
-                  required
-                  placeholder="Mobile Number"
-                  value={mobileNumber}
-                  onChange={(e) => setMobileNumber(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-100 focus:border-slate-300 focus:bg-white text-neutral-800 text-sm pl-11 pr-6 py-3 rounded-xl focus:outline-none transition-all placeholder-slate-400 font-semibold"
-                />
+               
+<input
+  type="tel"
+  required
+  maxLength={10}
+  inputMode="numeric"
+  placeholder="Mobile Number"
+  value={mobileNumber}
+  onChange={(e) => {
+    const value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    setMobileNumber(value);
+    setMobileError("");
+  }}
+  className={`w-full bg-slate-50 border ${mobileError ? "border-red-500" : "border-slate-100"} focus:border-slate-300 focus:bg-white text-neutral-800 text-sm pl-11 pr-6 py-3 rounded-xl focus:outline-none transition-all placeholder-slate-400 font-semibold`}
+/>
+
+{mobileError && (
+  <p className="absolute left-0 top-full mt-1 text-xs text-red-500">
+    {mobileError}
+  </p>
+)}
+
                 <span className="absolute right-3.5 top-3.5 text-red-500 font-bold">*</span>
               </div>
 
@@ -295,16 +330,15 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
               </div>
 
               {/* Apply Button */}
-              <button
-                type="submit"
-                className="w-full bg-[#f28580] hover:bg-[#e06c67] text-white font-sans font-bold text-sm py-3 px-6 rounded-xl transition-all duration-200 active:scale-95 shadow-sm hover:shadow-md flex items-center justify-center gap-2 focus:outline-none cursor-pointer whitespace-nowrap"
-              >
-                APPLY NOW
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </button>
-
+             <button
+  type="submit"
+  className="w-full bg-[#f28580] hover:bg-[#e06c67] text-white font-sans font-bold text-sm py-3 px-6 rounded-xl transition-all duration-200 active:scale-95 shadow-sm hover:shadow-md flex items-center justify-center gap-2 focus:outline-none cursor-pointer whitespace-nowrap"
+>
+  Check Course Fees & Eligibility
+  <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
+    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+  </svg>
+</button>
             </div>
 
           </form>
@@ -318,6 +352,19 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
 
             {/* Stat 1: Google Rating */}
             <div className="flex flex-col items-center justify-center border-r border-b border-white/10 pb-6 md:pb-0 md:border-b-0 md:border-r md:border-white/15">
+            <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#F5B323"
+  strokeWidth="2"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  aria-hidden="true"
+>
+  <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" />
+</svg>
               <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight flex items-center">
                 4.6<span className="text-2xl sm:text-3xl ml-0.5 font-normal">★</span>
               </span>
@@ -328,6 +375,21 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
 
             {/* Stat 2: Students Trained */}
             <div className="flex flex-col items-center justify-center border-b border-slate-100/10 pb-6 md:pb-0 md:border-b-0 md:border-r md:border-white/15">
+            <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#F5B323"
+  strokeWidth="2"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  aria-hidden="true"
+>
+  <path d="m2 10 10-5 10 5-10 5-10-5Z" />
+  <path d="M6 12v5c3.5 2.5 8.5 2.5 12 0v-5" />
+  <path d="M22 10v6" />
+</svg>
               <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight">
                 10,000+
               </span>
@@ -338,6 +400,23 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
 
             {/* Stat 3: Hiring Partners */}
             <div className="flex flex-col items-center justify-center border-r border-white/10 pt-6 md:pt-0 md:border-r md:border-white/15">
+            <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#F5B323"
+  strokeWidth="2"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  aria-hidden="true"
+>
+  <path d="m8 12 3 3a2 2 0 0 0 3-3l-2-2" />
+  <path d="m16 12 2-2 4 4-4 4-3-3" />
+  <path d="m8 12-2-2-4 4 4 4 3-3" />
+  <path d="m8 10 3-3a3 3 0 0 1 4 0l3 3" />
+  <path d="m10 13 2 2" />
+</svg>
               <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight">
                 200+
               </span>
@@ -348,6 +427,21 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
 
             {/* Stat 4: Govt Certified */}
             <div className="flex flex-col items-center justify-center pt-6 md:pt-0">
+              <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#F5B323"
+  strokeWidth="2"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  aria-hidden="true"
+>
+  <path d="M3 10h18L12 4 3 10Z" />
+  <path d="M5 10v9M9 10v9M15 10v9M19 10v9" />
+  <path d="M3 19h18M2 22h20" />
+</svg>
               <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight">
                 Govt
               </span>
@@ -357,6 +451,21 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             </div>
             {/* Stat 5: Years of Excellence */}
 <div className="flex flex-col items-center justify-center pt-6 md:pt-0">
+  <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#F5B323"
+  strokeWidth="2"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  aria-hidden="true"
+>
+  <circle cx="12" cy="9" r="6" />
+  <path d="m8.5 14-1 8 4.5-2.5 4.5 2.5-1-8" />
+  <path d="m12 6 1 2 2 .3-1.5 1.5.4 2.2-1.9-1-1.9 1 .4-2.2L8 8.3l2-.3 2-2Z" />
+</svg>
   <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight">
     8+
   </span>
@@ -386,7 +495,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
 
           {/* Card 1: Cabin Crew */}
-          <div className="bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-300">
+          <div className="course-card-interaction bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group">
             <div>
               <div className="w-full h-52 overflow-hidden relative">
         
@@ -465,7 +574,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           </div>
 
           {/* Card 2: Ground Staff */}
-          <div className="bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-300">
+          <div className="course-card-interaction bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group">
             <div>
               <div className="w-full h-52 overflow-hidden relative">
                 <img
@@ -543,7 +652,8 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           </div>
 
           {/* Card 3: AI & Data Science */}
-          <div className="bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-300">
+                   <div className="course-card-interaction bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group">
+
             <div>
               <div className="w-full h-52 overflow-hidden relative">
                 <img
@@ -576,7 +686,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                     <line x1="8" y1="2" x2="8" y2="6" />
                     <line x1="3" y1="10" x2="21" y2="10" />
                   </svg>
-                  12 Months
+                  6 Months
                 </div>
                 <div className="bg-[#1e417a] py-2 px-3 rounded-lg flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold font-sans">
                   <svg className="w-3.5 h-3.5 min-w-[14px]" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
@@ -1459,7 +1569,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             },
             {
               q: "Best AI and Data Science course in Mumbai after 12th.",
-              a: "Our 12-month AI & Data Science course is ideal for 12th graduates looking to enter tech. It features practical training in Python, Machine Learning, Generative AI, and databases, backed by placement support and flexible EMI options."
+              a: "Our 6-month AI & Data Science course is ideal for 12th graduates looking to enter tech. It features practical training in Python, Machine Learning, Generative AI, and databases, backed by placement support and flexible EMI options."
             },
             {
               q: "Do you provide placement for airport ground staff course.",
