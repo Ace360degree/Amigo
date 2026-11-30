@@ -234,8 +234,26 @@ export default function AirportGroundStaff() {
 
             <p className="text-[#475569] text-[12.5px] leading-relaxed mb-6 font-medium">
               Explore everything you need to know about an Airport Ground Staff career, including job roles, eligibility, career opportunities, interview preparation, and detailed career guides from Amigo Academy.
-            </p>
-
+            </p> <div className="inline-flex items-center gap-2 bg-white/95 border border-[#E8B84B] rounded-lg px-3 py-2 shadow-sm mb-4 w-fit">
+  <span className="text-[#b8860b] font-extrabold">✓</span>
+  <span className="text-[#17365d] text-[11px] font-extrabold">
+    100% Placement Assistance
+  </span>
+</div>
+           {/* Placement Assistance Highlight */}
+<div className="inline-flex items-center gap-3 bg-white border border-[#E8B84B] rounded-xl px-5 py-3 shadow-sm w-fit">
+  <span className="flex items-center justify-center w-8 h-8 rounded-full bg-[#fff5d6] text-[#b8860b] text-lg">
+    ✓
+  </span>
+  <div>
+    <p className="text-[#1C3E8A] font-extrabold text-sm sm:text-base">
+      100% Placement Assistance
+    </p>
+    <p className="text-slate-500 text-xs font-medium mt-0.5">
+      Interview preparation, grooming and career guidance
+    </p>
+  </div>
+</div>
             <div>
               <button
                 onClick={handleCTA}
@@ -284,6 +302,61 @@ export default function AirportGroundStaff() {
           </div>
         </div>
       </section>
+      {/* Ground Staff Course Highlights */}
+<section className="bg-white py-16 sm:py-20">
+  <div className="max-w-7xl mx-auto px-6 sm:px-8 md:px-12">
+
+    <div className="text-center mb-10">
+      <h2 className="text-3xl sm:text-[40px] font-extrabold text-[#1C3E8A] font-outfit">
+        Ground Staff Course Highlights
+      </h2>
+      <p className="text-slate-600 text-sm sm:text-base mt-3">
+        Develop essential skills for a successful career in airport operations.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      {[
+        {
+          title: "Passenger Handling",
+          description:
+            "Learn passenger assistance, check-in support, boarding procedures and customer service."
+        },
+        {
+          title: "Ticketing",
+          description:
+            "Understand airline ticketing, booking procedures, reservations and passenger documentation."
+        },
+        {
+          title: "Airport Operations",
+          description:
+            "Gain knowledge of airport operations, baggage coordination and ground handling activities."
+        }
+      ].map((item, index) => (
+        <div
+          key={index}
+          className="bg-[#fff8e7] rounded-2xl border border-[#f3e7c7] p-6 shadow-sm"
+        >
+          <div className="w-10 h-10 rounded-lg bg-white border border-[#E8B84B] flex items-center justify-center mb-5">
+            <span className="text-[#b8860b] font-extrabold text-lg">
+              {index + 1}
+            </span>
+          </div>
+
+          <h3 className="text-lg font-extrabold text-[#1C3E8A] font-outfit mb-2">
+            {item.title}
+          </h3>
+
+          <p className="text-slate-600 text-sm leading-relaxed">
+            {item.description}
+          </p>
+        </div>
+      ))}
+
+    </div>
+  </div>
+</section>
 
       {/* Roles & Responsibilities section */}
       <section className="bg-[#f4f7fa] py-20 sm:py-24 border-t border-slate-100/60">

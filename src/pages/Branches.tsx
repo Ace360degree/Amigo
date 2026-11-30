@@ -84,7 +84,7 @@ const branchShowcase = [
   {
     title: "Ghatkopar Branch (Head Office)",
     description:
-      "Our Ghatkopar branch serves as the head office of Amigo Academy and has been guiding students towards careers in aviation and technology since 2017.",
+      "Our Ghatkopar branch serves as the head office of Amigo Academy and has been guiding students towards careers in aviation and technology since 2018.",
     image: branchImage1,
     cta: "Explore Ghatkopar Branch",
     link: "/ghatkopar-branch"

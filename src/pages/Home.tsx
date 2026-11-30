@@ -96,8 +96,9 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           <div className="lg:col-span-6 flex flex-col space-y-4 sm:space-y-6 text-left items-start justify-center max-w-xl">
 
             <h1 className="text-[2rem] leading-[1.05] sm:text-5xl lg:text-[54px] font-sans font-extrabold tracking-tight text-[#0f2a4a] sm:leading-[1.12] max-w-[12ch] sm:max-w-none">
-              Your Aviation Dream Starts Here
-            </h1>
+                Launch Your Career as an Air Hostess or Ground Staff with 100% Placement Assistance
+
+         </h1>
 
             <p className="text-slate-600 text-xs sm:text-sm sm:text-base leading-relaxed font-sans max-w-md sm:max-w-xl">
               <span className="block sm:inline">Air Hostess & Cabin Crew</span>
@@ -313,7 +314,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
       {/* Stats Counter Section */}
       <section className="max-w-7xl mx-auto w-full px-4 sm:px-6 pt-10 pb-16 relative z-20">
         <div className="bg-[#1E417A] rounded-[2rem] shadow-[0_15px_30px_rgba(30,65,122,0.18)] py-6 sm:py-8 px-4 sm:px-6 max-w-5xl mx-auto text-white">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-y-6 md:gap-y-0 items-center justify-center text-center">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-y-6 md:gap-y-0 items-center justify-center text-center">
 
             {/* Stat 1: Google Rating */}
             <div className="flex flex-col items-center justify-center border-r border-b border-white/10 pb-6 md:pb-0 md:border-b-0 md:border-r md:border-white/15">
@@ -354,6 +355,15 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                 Certified
               </span>
             </div>
+            {/* Stat 5: Years of Excellence */}
+<div className="flex flex-col items-center justify-center pt-6 md:pt-0">
+  <span className="text-3xl sm:text-4xl font-extrabold text-[#DDAB30] tracking-tight">
+    8+
+  </span>
+  <span className="text-[10px] sm:text-xs font-bold tracking-widest text-slate-200 mt-2 uppercase">
+    Years of Excellence
+  </span>
+</div>
 
           </div>
         </div>
@@ -379,6 +389,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           <div className="bg-white rounded-[2rem] border border-neutral-100 shadow-[0_12px_30px_rgba(0,0,0,0.03)] overflow-hidden flex flex-col justify-between group hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-300">
             <div>
               <div className="w-full h-52 overflow-hidden relative">
+        
                 <img
                   src={courseCabin}
                   alt="Air Hostess / Cabin Crew Training"
@@ -390,7 +401,11 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                   Air Hostess / Cabin Crew & Hospitality Management
                 </h3>
                 <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans">
-                  12-month air hostess & cabin crew training across Ghatkopar, Andheri, Thane & Pune. Professional grooming, aviation training, interview preparation & dedicated placement support with easy EMI and scholarships up to ₹50,000.
+                  <ul className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans space-y-2">
+  <li>• In-flight safety & first aid</li>
+  <li>• Grooming & personality</li>
+  <li>• MSBSVET certified</li>
+</ul>
                 </p>
               </div>
             </div>
@@ -464,7 +479,11 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                   Airport Ground Staff & Hospitality Management
                 </h3>
                 <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans">
-                  12-month Govt-certified airport ground staff training in Mumbai & Pune — check-in, boarding, baggage & customer service, with placement support and easy EMI.
+                  <ul className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans space-y-2">
+  <li>• Passenger handling & ticketing</li>
+  <li>• Airport operations</li>
+  <li>• MSBSVET certified</li>
+</ul>
                 </p>
               </div>
             </div>
@@ -479,7 +498,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                     <line x1="8" y1="2" x2="8" y2="6" />
                     <line x1="3" y1="10" x2="21" y2="10" />
                   </svg>
-                  12 Months
+                  6 Months
                 </div>
                 <div className="bg-[#1e417a] py-2 px-3 rounded-lg flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold font-sans">
                   <svg className="w-3.5 h-3.5 min-w-[14px]" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
@@ -538,7 +557,11 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
                   AI & Data Science with Generative AI & Machine Learning
                 </h3>
                 <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans">
-                  12-month AI & Data Science course in Ghatkopar, Andheri, Thane & Pune — Python, Generative AI, machine learning, real projects & placement support. Easy EMI and scholarships up to ₹50,000. Apply now.
+                  <ul className="text-slate-500 text-xs sm:text-sm leading-relaxed font-sans space-y-2">
+  <li>• Python & machine learning</li>
+  <li>• Generative AI projects</li>
+  <li>• Placement support</li>
+</ul>
                 </p>
               </div>
             </div>
@@ -1128,7 +1151,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
           {[
             {
               name: "Jasmine Soni",
-              role: "Cabin Crew Emirates",
+              role: "Cabin Crew",
               batch: "Aviation Batch 2023",
               quote: "Amigoz Air Hostess Academy completely transformed my career path. The practical training and expert guidance helped me land my dream job as a Cabin Crew Member within months of graduating.",
               videoImg: Student1,
@@ -1138,7 +1161,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             },
             {
               name: "Swati Patil",
-              role: "Airport Ground Staff",
+              role: "Passenger Service Executive",
               batch: "Travel & Tourism 2022",
               quote: "The comprehensive curriculum covers every aspect of the industry. The instructors are real professionals who know what airlines are looking for. I am now happily working at International Airport.",
               videoImg: Student2,
@@ -1148,9 +1171,9 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             },
             {
               name: "Hardik Chari",
-              role: "Gust Service Exclusive",
+              role: "Guest Service Excecutive",
               batch: "Batch 2024",
-              quote: "\"Gust Service Exclusive Course Mumbai — zero to high-paying job. Placement team is exceptional.\"",
+              quote: "\"Guest Service Executive Course Mumbai — zero to high-paying job. Placement team is exceptional.\"",
               videoImg: Student3,
               avatarImg: Studentpf3,
               badge: "JOB ASSISTANCE",
@@ -1158,7 +1181,7 @@ export default function Home({ setCurrentPage }: HomeProps = {}) {
             },
             {
               name: "Isaac Edward",
-              role: "Passenger Service Excusive",
+              role: "Passenger Service Executive",
               batch: "Batch 2025",
               quote: "ROHAN S. \"12-month course + placement team = best move after 12th. Got placed at Mumbai Airport within 5 months.\"",
               videoImg: Student4,

@@ -52,7 +52,7 @@ export default function Footer() {
 
             {/* Paragraph Text */}
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed max-w-xs pt-1">
-              Founded in 2017, Amigo Academy has been envisaged as an academy steadily committed to delivering holistic training co...
+              Founded in 2018, Amigo Academy has been envisaged as an academy steadily committed to delivering holistic training co...
             </p>
             <button
               onClick={() => handleNavClick("/about-us")}

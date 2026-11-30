@@ -49,7 +49,7 @@ const overview: OverviewItem[] = [
   { label: "Timing", value: "Morning / Afternoon / Evening" },
   { label: "Our Branches", value: "Ghatkopar, Andheri & Thane" },
   { label: "Age", value: "17 to 24 Years" },
-  { label: "Duration", value: "12 Months (6 Days/Week, 2 Hours/Day)" },
+  { label: "Duration", value: "12 Months (5 Days/Week, 2 Hours/Day)" },
   { label: "Eligibility", value: "12th Pass" },
 ];
 
@@ -117,7 +117,7 @@ const criteriaCards: CriteriaCard[] = [
   {
     title: "Age Criteria",
     tag: "Required",
-    details: "17 to 24 Years",
+    details: "17 to 25 Years",
     note: "Relaxation possible for experienced candidates or applicants with airline-relevant background.",
   },
   {
@@ -150,7 +150,7 @@ const faqItems: FaqItem[] = [
   {
     question: "What is the duration of the air hostess / cabin crew course at Amigoz Academy?",
     answer:
-      "The air hostess / cabin crew course is a 12-month program with 6 days a week, 2 hours a day. Morning, afternoon and evening batches are available at our Ghatkopar, Andheri, Thane and Pune branches.",
+      "The air hostess / cabin crew course is a 12-month program with 5 days a week, 2 hours a day. Morning, afternoon and evening batches are available at our Ghatkopar, Andheri, Thane and Pune branches.",
   },
   {
     question: "What is the eligibility for the air hostess / cabin crew course?",
@@ -320,6 +320,20 @@ export default function AirHostessCabinCrew() {
               <span className="text-[#6b7280]">-</span>
               <span className="text-[#e31e24]">Practical Training</span>
             </div>
+            {/* Placement Assistance Highlight */}
+<div className="mt-5 inline-flex items-center gap-3 bg-white border border-[#E8B84B] rounded-xl px-5 py-3 shadow-sm">
+  <span className="flex items-center justify-center w-8 h-8 rounded-full bg-[#fff5d6] text-[#b8860b] text-lg">
+    ✓
+  </span>
+  <div>
+    <p className="text-[#17365d] font-extrabold text-sm sm:text-base">
+      100% Placement Assistance
+    </p>
+    <p className="text-slate-500 text-xs font-medium mt-0.5">
+      Interview preparation, grooming and career guidance
+    </p>
+  </div>
+</div>
 
             <div className="mt-8">
               <h2 className="text-[20px] font-bold text-[#17365d] mb-5">
@@ -358,7 +372,7 @@ export default function AirHostessCabinCrew() {
                     <span className="text-[#17365d]">♙</span>
                     <p>
                       <span className="font-semibold">Age:</span>
-                      <span className="ml-2">17 to 24 Years</span>
+                      <span className="ml-2">17 to 25 Years</span>
                     </p>
                   </div>
                 </div>
@@ -414,6 +428,13 @@ export default function AirHostessCabinCrew() {
                 <span className="text-[#e31e24] font-extrabold">•</span> Practical Training
               </li>
             </ul>
+           <div className="mt-4 inline-flex items-center gap-2 bg-white/95 border border-[#E8B84B] rounded-lg px-3 py-2 shadow-sm">
+  <span className="text-[#b8860b] font-extrabold">✓</span>
+  <span className="text-[#17365d] text-[11px] font-extrabold">
+    100% Placement Assistance
+  </span>
+</div>
+
           </div>
         </div>
 
@@ -864,7 +885,7 @@ export default function AirHostessCabinCrew() {
           {/* Bottom Stats */}
           <div className="mt-16 pt-12 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
             {[
-              { value: "1,200+", label: "Students Enrolled" },
+              { value: "10,000+", label: "Students Enrolled" },
               { value: "200+", label: "Hiring Partners" },
               { value: "90 Days", label: "Avg. Placement Time" },
             ].map((stat) => (
