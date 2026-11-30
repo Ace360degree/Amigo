@@ -82,7 +82,7 @@ const comparisonRows: ComparisonRow[] = [
     label: "Duration",
     cabinCrew: "12 Months",
     groundStaff: "6 Months",
-    aiDataScience: "12 Months",
+    aiDataScience: "6 Months",
   },
   {
     label: "Eligibility",
@@ -264,7 +264,7 @@ const faqItems: FaqItem[] = [
   {
     question: "How long are the courses?",
     answer:
-      "Each programme is designed as a 12-month course structure with practical training, classroom learning, and placement support.",
+    "Each programme has a different duration based on its curriculum. The Cabin Crew course is 12 months, while Airport Ground Staff and AI & Data Science are 6 months."
   },
   {
     question: "What is the minimum eligibility?",
@@ -421,20 +421,20 @@ export default function Courses() {
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 md:px-12 py-4 sm:py-6 lg:py-10 w-full">
           <div className="max-w-[600px] space-y-4 sm:space-y-6">
             {/* Heading for Mobile */}
-            <h1 className="sm:hidden text-[32px] font-extrabold tracking-tight text-[#112a46] leading-[1.12]">
+            <p className="sm:hidden text-[32px] font-extrabold tracking-tight text-[#112a46] leading-[1.12]">
               Find the Right<br />
               Course for<br />
               <span className="text-[#F5A623]">
                 Your Career<br />
                 Goals
               </span>
-            </h1>
+            </p>
 
             {/* Heading for Desktop */}
-            <h1 className="hidden sm:block text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#112a46] leading-[1.1]">
+            <p className="hidden sm:block text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#112a46] leading-[1.1]">
               Find the Right Course for{" "}
               <span className="text-[#E6A020] block">Your Career Goals</span>
-            </h1>
+            </p>
 
             {/* Description Paragraph */}
             <p className="max-w-[270px] sm:max-w-[400px] text-xs sm:text-[15px] leading-[1.65] sm:leading-[1.7] text-slate-600 font-normal">
@@ -565,7 +565,7 @@ export default function Courses() {
                           ? "/courses/ai-data-science-with-generative-ai-machine-learning"
                           : "/contact#enquiry-form"
                   }
-                  className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-[#e31e24] px-5 py-3 text-xs font-bold text-white shadow-[0_12px_25px_rgba(227,30,36,0.15)] transition-all hover:bg-[#c8191f] active:scale-95"
+                  className="btn-primary w-full mt-6"
                 >
                   {course.cta}
                   <span className="ml-2">+</span>
@@ -631,7 +631,7 @@ export default function Courses() {
 
           <a
             href="/contact#enquiry-form"
-            className="mt-10 inline-flex items-center justify-center rounded-full bg-[#e31e24] px-8 py-3.5 text-sm font-bold text-white shadow-[0_12px_25px_rgba(227,30,36,0.16)] transition-all hover:bg-[#c8191f] active:scale-95"
+            className="btn-secondary mt-10"
           >
             Book Free Career Counselling
             <span className="ml-2">+</span>

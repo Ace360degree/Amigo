@@ -111,9 +111,9 @@ export default function ThaneBranch() {
 
         <div className="relative max-w-7xl mx-auto w-full px-6 sm:px-8 md:px-12 z-20 py-16 lg:py-0">
           <div className="max-w-[580px] lg:max-w-[650px] text-left flex flex-col space-y-8">
-            <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.2] mb-2">
+            <p className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.2] mb-2">
               Amigo Academy<br />Thane Branch
-            </h1>
+            </p>
             <p className="text-slate-600 font-sans font-semibold text-xs sm:text-[16px] leading-relaxed max-w-xl">
               Located in the heart of Thane, the Amigo Academy Thane Branch offers students convenient access to career-focused training in aviation and technology. Through practical learning, dedicated placement support, and honest career guidance, we help students take confident steps towards building successful professional careers.
             </p>
@@ -142,10 +142,10 @@ export default function ThaneBranch() {
 
           {/* Text Content overlay matching screenshot */}
           <div className="absolute inset-y-0 left-0 z-10 px-5 flex flex-col justify-center max-w-[280px]">
-            <h1 className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
+            <p className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
               Amigo Academy<br />
               Thane Branch
-            </h1>
+            </p>
 
             <p className="text-[#475569] text-[12.5px] leading-relaxed mb-6 font-medium">
               Located in the heart of Thane, the Amigo Academy Thane Branch gives students convenient access to career-focused training in aviation and technology. With practical learning, dedicated placement support, and honest career guidance, we help students take confident steps towards successful careers.

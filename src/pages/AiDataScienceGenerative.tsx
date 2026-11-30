@@ -247,7 +247,7 @@ export default function AiDataScienceGenerative() {
 
   <div className="relative z-10 px-4 pt-8">
 
-    <h1
+    <p
       className="
         max-w-[220px]
         text-[26px]
@@ -266,7 +266,7 @@ export default function AiDataScienceGenerative() {
       &amp; Machine
       <br />
       Learning
-    </h1>
+    </p>
 
 
     <div className="mt-4 space-y-[5px]">
@@ -381,9 +381,9 @@ export default function AiDataScienceGenerative() {
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] font-extrabold tracking-tight text-[#1f3658] leading-[1.05]">
+                <p className="text-3xl sm:text-4xl md:text-5xl lg:text-[58px] font-extrabold tracking-tight text-[#1f3658] leading-[1.05]">
                   AI &amp; Data Science with Generative AI &amp; Machine Learning
-                </h1>
+                </p>
                 <div className="text-sm sm:text-base font-semibold text-slate-700 leading-6">
                   6 Months <span className="mx-2 text-slate-300">&bull;</span> Certificate Program <span className="mx-2 text-[#e31e24]">&bull;</span> Live Projects
                 </div>

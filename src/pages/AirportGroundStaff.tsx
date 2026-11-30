@@ -193,9 +193,9 @@ export default function AirportGroundStaff() {
 
         <div className="relative max-w-7xl mx-auto w-full px-6 sm:px-8 md:px-12 z-20 py-16 lg:py-0">
           <div className="max-w-xl lg:max-w-[680px] text-left flex flex-col space-y-6">
-            <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.15]">
+            <p className="text-3xl sm:text-4xl lg:text-[50px] font-outfit font-extrabold tracking-tight text-[#1C3E8A] leading-[1.15]">
               Airport Ground Staff Career Guide
-            </h1>
+            </p>
 
             <p className="text-slate-600 font-sans font-semibold text-xs sm:text-[18px] leading-relaxed max-w-lg sm:max-w-xl">
               Explore everything you need to know about an Airport Ground Staff career, including job roles, eligibility, career opportunities, interview preparation, and detailed career guides from Amigo Academy.
@@ -226,11 +226,11 @@ export default function AirportGroundStaff() {
 
           {/* Text Content overlay matching screenshot */}
           <div className="absolute inset-y-0 left-0 z-10 px-5 flex flex-col justify-center max-w-[280px]">
-            <h1 className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
+            <p className="text-[28px] font-extrabold text-[#17365d] leading-[1.15] tracking-tight mb-4 font-outfit">
               Airport<br />
               Ground Staff<br />
               Career Guide
-            </h1>
+            </p>
 
             <p className="text-[#475569] text-[12.5px] leading-relaxed mb-6 font-medium">
               Explore everything you need to know about an Airport Ground Staff career, including job roles, eligibility, career opportunities, interview preparation, and detailed career guides from Amigo Academy.
